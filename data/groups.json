@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/AffiliateMarket Referral Revenue",
+    "platform": "Reddit",
+    "category": "Affiliate Revenue",
+    "memberCount": "42,000+ members",
+    "description": "Setting up customer referral programs, creator affiliate commissions, and co-branded promotion bundles.",
+    "joinUrl": "https://www.reddit.com/r/AffiliateMarket/",
+    "tags": [
+      "affiliate",
+      "referral",
+      "commissions",
+      "reddit"
+    ],
+    "id": "shopify-dropshipping-viral-hub-reddit-13",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "title": "r/adops Ad Operations & Tracking",
     "platform": "Reddit",
     "category": "Tracking & CAPI",
@@ -15,7 +34,7 @@
     "id": "shopify-dropshipping-viral-hub-reddit-12",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -872,24 +891,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/AffiliateMarket Referral Revenue",
-    "platform": "Reddit",
-    "category": "Affiliate Revenue",
-    "memberCount": "42,000+ members",
-    "description": "Setting up customer referral programs, creator affiliate commissions, and co-branded promotion bundles.",
-    "joinUrl": "https://www.reddit.com/r/AffiliateMarket/",
-    "tags": [
-      "affiliate",
-      "referral",
-      "commissions",
-      "reddit"
-    ],
-    "id": "shopify-dropshipping-viral-hub-reddit-13",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/onlinebusiness Digital Commerce",
