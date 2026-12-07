@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/onlinebusiness Digital Commerce",
+    "platform": "Reddit",
+    "category": "Online Business",
+    "memberCount": "68,000+ members",
+    "description": "Case studies, revenue proof, payment gateway optimization, and recurring subscription e-commerce models.",
+    "joinUrl": "https://www.reddit.com/r/onlinebusiness/",
+    "tags": [
+      "onlinebusiness",
+      "subscriptions",
+      "ecommerce",
+      "reddit"
+    ],
+    "id": "shopify-dropshipping-viral-hub-reddit-14",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "title": "r/AffiliateMarket Referral Revenue",
     "platform": "Reddit",
     "category": "Affiliate Revenue",
@@ -15,7 +34,7 @@
     "id": "shopify-dropshipping-viral-hub-reddit-13",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -891,24 +910,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/onlinebusiness Digital Commerce",
-    "platform": "Reddit",
-    "category": "Online Business",
-    "memberCount": "68,000+ members",
-    "description": "Case studies, revenue proof, payment gateway optimization, and recurring subscription e-commerce models.",
-    "joinUrl": "https://www.reddit.com/r/onlinebusiness/",
-    "tags": [
-      "onlinebusiness",
-      "subscriptions",
-      "ecommerce",
-      "reddit"
-    ],
-    "id": "shopify-dropshipping-viral-hub-reddit-14",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/webdev Storefront Engineering",
