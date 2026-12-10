@@ -1,5 +1,24 @@
 [
   {
+    "title": "Dropshipping & Ecom Discord",
+    "platform": "Discord",
+    "category": "Dropshipping Community",
+    "memberCount": "55,000+ members",
+    "description": "Active community discussing ad creatives, landing page optimization, winning product spy tools, and shipping times.",
+    "joinUrl": "https://discord.gg/dropshipping",
+    "tags": [
+      "dropshipping",
+      "discord",
+      "creatives",
+      "tools"
+    ],
+    "id": "shopify-dropshipping-viral-hub-discord-17",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "title": "Shopify Official Discord Guild",
     "platform": "Discord",
     "category": "Shopify Hub",
@@ -15,7 +34,7 @@
     "id": "shopify-dropshipping-viral-hub-discord-16",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -948,24 +967,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Dropshipping & Ecom Discord",
-    "platform": "Discord",
-    "category": "Dropshipping Community",
-    "memberCount": "55,000+ members",
-    "description": "Active community discussing ad creatives, landing page optimization, winning product spy tools, and shipping times.",
-    "joinUrl": "https://discord.gg/dropshipping",
-    "tags": [
-      "dropshipping",
-      "discord",
-      "creatives",
-      "tools"
-    ],
-    "id": "shopify-dropshipping-viral-hub-discord-17",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "E-Commerce Elite Discord Lounge",
