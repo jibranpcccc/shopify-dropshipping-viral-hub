@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/startups E-Commerce Founders",
+    "platform": "Reddit",
+    "category": "Founder Network",
+    "memberCount": "1,850,000+ members",
+    "description": "Discussions on direct-to-consumer brand launches, working capital financing, and supplier contract terms.",
+    "joinUrl": "https://www.reddit.com/r/startups/",
+    "tags": [
+      "startups",
+      "dtc",
+      "founders",
+      "reddit"
+    ],
+    "id": "shopify-dropshipping-viral-hub-reddit-26",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "title": "Facebook Ads Blueprint Telegram",
     "platform": "Telegram",
     "category": "Ad Strategies",
@@ -15,7 +34,7 @@
     "id": "shopify-dropshipping-viral-hub-telegram-25",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1119,24 +1138,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/startups E-Commerce Founders",
-    "platform": "Reddit",
-    "category": "Founder Network",
-    "memberCount": "1,850,000+ members",
-    "description": "Discussions on direct-to-consumer brand launches, working capital financing, and supplier contract terms.",
-    "joinUrl": "https://www.reddit.com/r/startups/",
-    "tags": [
-      "startups",
-      "dtc",
-      "founders",
-      "reddit"
-    ],
-    "id": "shopify-dropshipping-viral-hub-reddit-26",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/SideProject Storefront Launches",
